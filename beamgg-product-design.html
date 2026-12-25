@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>dan.dsgns - Beam.gg Product Design</title>
+    <meta name="description" content="A study behind Beam.gg’s product design and prototype: telling user requests apart from user needs." />
+
+    <link rel="canonical" href="https://dandsgns.com/beamgg-product-design.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="dan.dsgns - Beam.gg Product Design" />
+    <meta property="og:description" content="A study behind Beam.gg’s product design and prototype: telling user requests apart from user needs." />
+    <meta property="og:image" content="https://dandsgns.com/images/og/beamgg-product-design.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://dandsgns.com/beamgg-product-design.html" />
+    <meta property="og:site_name" content="dan.dsgns" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dandsgns.com/images/og/beamgg-product-design.jpg" />
+    <meta name="twitter:title" content="dan.dsgns - Beam.gg Product Design" />
+    <meta name="twitter:description" content="A study behind Beam.gg’s product design and prototype: telling user requests apart from user needs." />
+
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="images/dandsgns-20favicon.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="48x48" href="images/dandsgns-20favicon-1.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="192x192" href="images/dandsgns-20favicon-2.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="512x512" href="images/dandsgns-20favicon-3.jpg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/app-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Akshar:wght@300..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/site.js"></script>
+    <script src="js/cursor.js" defer></script>
+    <script src="js/smooth-scroll.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/article-figures.js" defer></script>
+</head>
+
+<body>
+    <!-- Logo hover heat haze (used by css/style.css). Noise wobbles over time and
+         displaces the wordmark: low x-frequency + high y-frequency = horizontal
+         ripples stacked vertically, like heat shimmer. -->
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+        <filter id="heat-haze" x="-5%" y="-30%" width="110%" height="160%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.004 0.045" numOctaves="1" seed="4" result="noise">
+                <animate attributeName="baseFrequency" dur="2.4s" repeatCount="indefinite"
+                    values="0.004 0.045; 0.006 0.06; 0.003 0.052; 0.004 0.045" />
+            </feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="15" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <header class="section-header" data-reveal="top">
+        <div class="container">
+            <nav class="header-div">
+                <a href="index.html#studies" class="header-link-div div-left">
+                    <span class="header-link">what</span>
+                </a>
+                <a href="index.html" class="header-logo">
+                    <span class="header-wordmark">dan.dsgns</span>
+                </a>
+                <a href="#footer" class="header-link-div div-right">
+                    <span class="header-link">where</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <article>
+            <div class="container-article">
+                <div class="article-div">
+                    <h1 class="article-title">Distinguishing user requests from user needs — Beam.gg Product Design</h1>
+                    <p><em>A study behind Beam.gg’s product design and prototype — for its defining feature see <a href="beamgg-gamification-strategy.html">Gamification Strategy</a> and also <a href="beamgg-website-brand.html">Website and Brand Identity</a>.</em></p>
+                    <div class="article-block">
+                        <figure class="article-figure">
+                            <img width="1600" height="900" src="images/beam-gg/product/cover.webp" data-full="images/beam-gg/product/cover-full.webp" alt="The Beam.gg community feed on desktop and mobile, with a custom reactions pop-out, next to the Beam logo" loading="lazy" />
+                        </figure>
+                        <h2>We made a box but the customers needed pallets.</h2>
+                        <p class="article-lede">That was one challenge our small team of less than five faced in 2020–2022 when designing Beam.gg, a forum-based B2B2C community platform. As the <mark>sole designer</mark>, I handled everything from <mark>wireframing to prototyping</mark>, designing <mark>in parallel for mobile and desktop</mark>. Customers kept asking for more feeds when what they actually needed was <mark>better structure</mark>, which led to <mark>a more scalable product</mark>.</p>
+                        <p>The initial structure was built around a single main feed with post-type categorization, giving users a straightforward and familiar navigation. The challenge wasn’t just expanding the scope of what we planned, but doing it without breaking what was already built.</p>
+                        <div class="article-spacer"></div>
+                        <h2>One feed wasn’t enough, and our solution landed sideways.</h2>
+                        <p>When the 2020 pandemic forced people to stay home, demand for online groups exploded. The existing platforms like Reddit, Facebook, and general social media had the same flaw: the creator did not own their community. Beam.gg was built around this idea in a B2B2C format, giving businesses ownership and control over their platform.</p>
+                        <p>As the product took shape and we did a soft launch, the most common feedback we received from the first customers was clear: <strong>they wanted more than just one feed for their community.</strong> We had already implemented post categories and hashtags, so <em>we thought multiple forums would be redundant and unnecessary.</em> However, with this much feedback around it, we haphazardly implemented Subforums as the very first user-requested feature.</p>
+                        <p>Given the rushed approach to deliver the request, the implementation — especially UX-wise — was not good. We solved the problem of offering more than one forum for the communities, but without good discoverability and general ease of use, having more than one forum was in some ways a negative thing, as <strong>entire posts and topics of discussion could be hidden away from an unaware user.</strong></p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/product/rushed-subforums.webp" data-full="images/beam-gg/product/rushed-subforums-full.webp" alt="The first Subforums implementation: the extra forums listed in a dropdown menu above the feed" loading="lazy" />
+                            <figcaption>The first Subforums: tucked away in a dropdown, easy to miss.</figcaption>
+                        </figure>
+                        <h2>Visibility was bad, but structure was the problem in disguise.</h2>
+                        <p>With the customers getting what they asked for but in a less than ideal way, the feedback we kept getting through direct channels showed we needed to address the feature in a more fleshed out, proper way.</p>
+                        <p>It became clear that, although they were asking for more instances of the feed, <strong>what they actually needed was better categorization and separation within the community.</strong> Putting the Subforums on display in the UI would have worked fine, but it wouldn’t have solved the issue for good.</p>
+                        <p>At the expense of keeping the existing problem live for longer, I decided to plan ahead and work on the fix in a major way. Instead of simply giving more visibility for the Subforums in the UI, I gathered all the pieces of what it meant for users to submit and interact with a post and brought them back to the drawing board.</p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/product/forum-structure.webp" data-full="images/beam-gg/product/forum-structure-full.webp" alt="Diagram: Main Forum, Subforum, Category and Post as four separate levels on the left; on the right Main Forum, Subforum and Category merged into one level above Post" loading="lazy" />
+                            <figcaption>The plan was to make structural changes to streamline the overall browsing experience.</figcaption>
+                        </figure>
+                        <h2>Fixing the structure brought in a much-needed polish.</h2>
+                        <p>The final implementation took form with various systems in place. Not only did Subforums have a clear place in the UI, but <strong>we also merged post categories into the forum hierarchy</strong>, giving community owners even more control and flexibility over the community organization.</p>
+                        <p>Visually, the community feed was now much more readable and accessible. Everything had its place and was visually distinct in a way that all the introduced features could be understood by the users. The wider feed gave posts more breathing room, the “Read more” accommodated more posts in busier feeds, and the improved comment section and general feed types made it easier to sort through what users wanted to see first. All of this was fully customizable by the community owners.</p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/product/feed-before-after.webp" data-full="images/beam-gg/product/feed-before-after-full.webp" alt="The community feed before the redesign, faded on the left, and after on the right, with the mobile menu in front" loading="lazy" />
+                            <figcaption>Before: Narrow reading area, hidden subforums. After: Wider reading area, visible and persistent subforums.</figcaption>
+                        </figure>
+                        <h2>Designing for Community Owners and Members simultaneously was also a challenge.</h2>
+                        <p>Another upgrade we made was the introduction of Discord-like user roles, which also solved another common user request of making communities private, giving businesses real control over who sees what. On this one, leadership decided on a manual one-by-one approval system which would require admin work to accept members into the communities. <strong>I pushed for facilitating the experience by adding a Whitelist feature</strong>, which was highly praised by community owners as it made it simple to invite and pre-approve members by adding their email addresses or email domains into the list.</p>
+                        <p>Creating the navigation for this meant that we needed to give owners deep-level control over the permissions, and also make it so users could tell at a glance how and what these permissions changed in their experience. Small details went a long way in solving that, such as adding username badges for Admins and Moderators, and adding locked visuals to inaccessible areas on the community for users without viewing permissions.</p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/product/whitelist-roles.webp" data-full="images/beam-gg/product/whitelist-roles-full.webp" alt="The Member Approval whitelist with the Add Batch Whitelist modal, the User Roles settings with the New Role editor, and a phone showing a private community’s locked screen" loading="lazy" />
+                            <figcaption>Invite whitelist earned us praise, and owners got access to custom user roles, allowing for fine control over who sees what and where.</figcaption>
+                        </figure>
+                        <h2>Desktop and Mobile experiences needed to go hand in hand.</h2>
+                        <p>As a solo designer on the project, managing the scope and maintaining consistency was one of the most difficult things. Initially, the design philosophy was <em>“Mobile first,”</em> but as the product evolved it became clear both mobile and desktop had to be put on the same level to keep things coherent.</p>
+                        <p>One of the things we did was <strong>keep the navigation always visible no matter where you were on the platform.</strong> On desktop, that meant keeping the left navigation of forums and categories always on screen, as well as a button to submit new posts next to the profile icon. For mobile, the left-hand hamburger menu did the job of keeping forums always there, and the bottom navigation now had a bigger emphasis on the user profile, but always having the <em>“new post”</em> button right next to it.</p>
+                        <p>In general, these changes made it so the member experience for both mobile and desktop didn’t have compromises. The limitations we had were more owner-sided, as translating things such as analytics graphs and general Dashboard settings was more time- and resource-consuming than the project allowed at the time.</p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/product/navigation.webp" data-full="images/beam-gg/product/navigation-full.webp" alt="The community on desktop with its left navigation, and two phones with the menu button up top and the bottom bar with profile and new post" loading="lazy" />
+                            <figcaption>Navigation always in reach: the left sidebar and new post button on desktop, the menu and bottom bar on mobile.</figcaption>
+                        </figure>
+                        <h2>A final update brought in sleek visuals and improved navigation for everyone.</h2>
+                        <p>Despite taking a long time to ship as it had so many different moving parts, this update felt to me and the team like <strong>our product was elevated to a higher standard.</strong> The active users at the time really enjoyed the new forms of customization that they could now access in their communities, and we also got comments about how it was now easier to navigate in the new UI.</p>
+                        <figure class="article-figure">
+                            <video width="2400" height="1800" poster="images/beam-gg/product/showcase.jpg" aria-label="Clicking through the final prototype: on desktop, the feed, filters, a post with its comments, a locked private subforum and submitting a new post; on mobile, the menu, a post with a poll, writing a comment with mentions, and a member profile with quests"
+                                   muted loop playsinline preload="none" controls>
+                                <source src="images/beam-gg/product/showcase.webm" type="video/webm" />
+                                <source src="images/beam-gg/product/showcase.mp4" type="video/mp4" />
+                            </video>
+                            <figcaption>Prototype of the updated feed UI in action, desktop and mobile views.</figcaption>
+                        </figure>
+                        <p>In hindsight, this update unfortunately couldn’t fix the biggest problem we had in our platform, which was the lack of users that would help us push the product even further. Another thing that would’ve made this update even better would be polishing the browsing experience with micro-interactions across the whole platform, but due to budget and time constraints this was pushed to the back burner.</p>
+                        <p>Moving on from this project, I learned that no matter how much you plan ahead, users might end up asking for something different than you had prepared for. For my next projects, I’d love to be able to tackle such problems with a broader team of designers and collaborate to find the solutions that make sense and can be implemented realistically.</p>
+                        <div class="article-spacer"></div>
+                        <p><em>Also read the other Beam.gg studies, <a href="beamgg-gamification-strategy.html">Gamification Strategy</a> and <a href="beamgg-website-brand.html">Website and Brand Identity</a>.</em></p>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-div">
+                <p class="footer-text">Find me here</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/ddiniiz/" class="footer-link">[linkedin]</a>
+                    <a href="mailto:danilo.dsgns@gmail.com?subject=Portfolio%20Site%20Contact"
+                        class="footer-link">[email]</a>
+                    <a href="/files/danilo-diniz-cv.pdf" class="footer-link" download>[download cv]</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

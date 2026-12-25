@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>dan.dsgns - Beam.gg Early Concepts</title>
+    <meta name="description" content="An early-2020 proof of concept for Beam.gg as a platform built around video game tournaments." />
+
+    <link rel="canonical" href="https://dandsgns.com/beamgg-early-concepts.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="dan.dsgns - Beam.gg Early Concepts" />
+    <meta property="og:description" content="An early-2020 proof of concept for Beam.gg as a platform built around video game tournaments." />
+    <meta property="og:image" content="https://dandsgns.com/images/og/beamgg-early-concepts.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://dandsgns.com/beamgg-early-concepts.html" />
+    <meta property="og:site_name" content="dan.dsgns" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dandsgns.com/images/og/beamgg-early-concepts.jpg" />
+    <meta name="twitter:title" content="dan.dsgns - Beam.gg Early Concepts" />
+    <meta name="twitter:description" content="An early-2020 proof of concept for Beam.gg as a platform built around video game tournaments." />
+
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="images/dandsgns-20favicon.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="48x48" href="images/dandsgns-20favicon-1.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="192x192" href="images/dandsgns-20favicon-2.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="512x512" href="images/dandsgns-20favicon-3.jpg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/app-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Akshar:wght@300..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/site.js"></script>
+    <script src="js/cursor.js" defer></script>
+    <script src="js/smooth-scroll.js" defer></script>
+    <script src="js/holofoil.js" defer></script>
+    <script src="js/smoke.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/article-figures.js" defer></script>
+</head>
+
+<body>
+    <!-- Logo hover heat haze (used by css/style.css). Noise wobbles over time and
+         displaces the wordmark: low x-frequency + high y-frequency = horizontal
+         ripples stacked vertically, like heat shimmer. -->
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+        <filter id="heat-haze" x="-5%" y="-30%" width="110%" height="160%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.004 0.045" numOctaves="1" seed="4" result="noise">
+                <animate attributeName="baseFrequency" dur="2.4s" repeatCount="indefinite"
+                    values="0.004 0.045; 0.006 0.06; 0.003 0.052; 0.004 0.045" />
+            </feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="15" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <header class="section-header" data-reveal="top">
+        <div class="container">
+            <nav class="header-div">
+                <a href="index.html#studies" class="header-link-div div-left">
+                    <span class="header-link">what</span>
+                </a>
+                <a href="index.html" class="header-logo">
+                    <span class="header-wordmark">dan.dsgns</span>
+                </a>
+                <a href="#footer" class="header-link-div div-right">
+                    <span class="header-link">where</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Project overview: holofoil intro (as on gallery.html), one intro
+         paragraph, then the work with captions. Figures are .article-figure,
+         so js/article-figures.js adds hover + Inspect. Images are built by
+         scripts/build_beam_concepts.py. -->
+    <main>
+        <section class="section-gallery">
+            <div class="container-reading">
+                <div class="gallery-intro holofoil" data-reveal="bottom" data-reveal-delay="300">
+                    <h1 class="card-title gallery-title">Beam.gg Early Concepts</h1>
+                    <div class="work-tile-tags">
+                        <div class="info-tag"><img src="images/adobe-icon.svg" width="15" alt="" class="info-tag-icon" />
+                            <p class="tag-label">Adobe</p>
+                        </div>
+                        <div class="info-tag"><img src="images/study-icon.svg" width="15" alt="" class="info-tag-icon" />
+                            <p class="tag-label">Overview</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="index.html#other-works" class="button-primary gallery-back" data-reveal="left" data-reveal-delay="400">&larr; Back to works</a>
+
+                <p class="overview-intro article-lede" data-reveal="bottom" data-reveal-delay="500">Before Beam.gg became an online community platform, it started as an idea built around <mark>video game tournaments</mark>. Early in 2020 I designed this <mark>proof of concept</mark> for that version: an event site for a sample league in New York, with a landing page, the season’s tournaments, tournament pages for info, teams, groups and results, team rosters, and forums for players and fans.</p>
+
+                <div class="overview-gallery">
+                    <figure class="article-figure">
+                        <img width="1600" height="901" src="images/beam-concepts/showcase-1.webp" data-full="images/beam-concepts/showcase-1-full.webp" alt="Angled mockup of the concept’s screens laid out in a grid" loading="lazy" />
+                        <figcaption>The concept’s screens, laid out together.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="901" src="images/beam-concepts/showcase-2.webp" data-full="images/beam-concepts/showcase-2-full.webp" alt="Angled mockup of the concept’s screens, led by the New York event landing page" loading="lazy" />
+                        <figcaption>Showcase, led by the event landing page.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1083" src="images/beam-concepts/landing.webp" data-full="images/beam-concepts/landing-full.webp" alt="Event landing page for a sample event, NA Esports League New York at Madison Square Garden: hero, about section with a video, event stats and the season’s tournaments" loading="lazy" />
+                        <figcaption>Event landing page for a sample event. Inspect to see the full page.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1518" src="images/beam-concepts/tournaments-season.webp" data-full="images/beam-concepts/tournaments-season-full.webp" alt="Tournaments – Season 2020: a list of the event’s three tournament days" loading="lazy" />
+                        <figcaption>Tournaments of the season.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1518" src="images/beam-concepts/tournament-info.webp" data-full="images/beam-concepts/tournament-info-full.webp" alt="Tournament page, Info tab: teams and region" loading="lazy" />
+                        <figcaption>Tournament page: info.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1518" src="images/beam-concepts/tournament-teams.webp" data-full="images/beam-concepts/tournament-teams-full.webp" alt="Tournament page, Teams tab: the registered teams" loading="lazy" />
+                        <figcaption>Tournament page: teams.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1518" src="images/beam-concepts/team-roster.webp" data-full="images/beam-concepts/team-roster-full.webp" alt="Team page with the roster, latest match and next match" loading="lazy" />
+                        <figcaption>Team page with roster and matches.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1518" src="images/beam-concepts/tournament-groups.webp" data-full="images/beam-concepts/tournament-groups-full.webp" alt="Tournament page, Results tab: the groups" loading="lazy" />
+                        <figcaption>Tournament page: groups.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1518" src="images/beam-concepts/tournament-results.webp" data-full="images/beam-concepts/tournament-results-full.webp" alt="Tournament page, Results tab: a standings table" loading="lazy" />
+                        <figcaption>Tournament page: standings.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1988" src="images/beam-concepts/forums.webp" data-full="images/beam-concepts/forums-full.webp" alt="Forums: a list of threads with votes and tags" loading="lazy" />
+                        <figcaption>Forums: thread list.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1988" src="images/beam-concepts/forum-thread.webp" data-full="images/beam-concepts/forum-thread-full.webp" alt="Forum thread with the post, a reply box and nested comments" loading="lazy" />
+                        <figcaption>Forums: a thread with replies.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-div">
+                <p class="footer-text">Find me here</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/ddiniiz/" class="footer-link">[linkedin]</a>
+                    <a href="mailto:danilo.dsgns@gmail.com?subject=Portfolio%20Site%20Contact"
+                        class="footer-link">[email]</a>
+                    <a href="/files/danilo-diniz-cv.pdf" class="footer-link" download>[download cv]</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

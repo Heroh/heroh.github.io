@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>dan.dsgns - A design portfolio by Danilo Diniz</title>
+    <meta name="description"
+        content="A self-taught UX/UI and Product Designer with nearly a decade of experience in the world of tech-startups." />
+
+    <link rel="canonical" href="https://dandsgns.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="dan.dsgns - A design portfolio by Danilo Diniz" />
+    <meta property="og:description"
+        content="A self-taught UX/UI and Product Designer with nearly a decade of experience in the world of tech-startups." />
+    <meta property="og:image" content="https://dandsgns.com/images/dandsgns-20open-20graph.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://dandsgns.com/" />
+    <meta property="og:site_name" content="dan.dsgns" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dandsgns.com/images/dandsgns-20open-20graph.jpg" />
+    <meta name="twitter:title" content="dan.dsgns - A design portfolio by Danilo Diniz" />
+    <meta name="twitter:description"
+        content="A self-taught UX/UI and Product Designer with nearly a decade of experience in the world of tech-startups." />
+
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="images/dandsgns-20favicon.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="48x48" href="images/dandsgns-20favicon-1.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="192x192" href="images/dandsgns-20favicon-2.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="512x512" href="images/dandsgns-20favicon-3.jpg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/app-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Akshar:wght@300..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/site.js"></script>
+    <script src="js/holofoil.js" defer></script>
+    <script src="js/smoke.js" defer></script>
+    <script src="js/cursor.js" defer></script>
+    <script src="js/smooth-scroll.js" defer></script>
+    <!-- Structured data: who the site belongs to (for search results) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://dandsgns.com/#danilo",
+          "name": "Danilo Diniz",
+          "jobTitle": "Product Designer",
+          "url": "https://dandsgns.com/",
+          "sameAs": [
+            "https://www.linkedin.com/in/ddiniiz/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://dandsgns.com/#website",
+          "name": "dan.dsgns",
+          "url": "https://dandsgns.com/",
+          "author": {
+            "@id": "https://dandsgns.com/#danilo"
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Logo hover heat haze (used by css/style.css). Noise wobbles over time and
+         displaces the wordmark: low x-frequency + high y-frequency = horizontal
+         ripples stacked vertically, like heat shimmer. -->
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+        <filter id="heat-haze" x="-5%" y="-30%" width="110%" height="160%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.004 0.045" numOctaves="1" seed="4" result="noise">
+                <animate attributeName="baseFrequency" dur="2.4s" repeatCount="indefinite"
+                    values="0.004 0.045; 0.006 0.06; 0.003 0.052; 0.004 0.045" />
+            </feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="15" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <header class="section-header" data-reveal="top">
+        <div class="container">
+            <nav class="header-div">
+                <a href="#studies" class="header-link-div div-left">
+                    <span class="header-link">what</span>
+                </a>
+                <a href="index.html" aria-current="page" class="header-logo">
+                    <span class="header-wordmark">dan.dsgns</span>
+                </a>
+                <a href="#footer" class="header-link-div div-right">
+                    <span class="header-link">where</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-hero">
+            <div class="container">
+                <div class="hero-div">
+                    <div class="hero-heading">
+                        <p class="hero-eyebrow" data-reveal="left" data-reveal-delay="200">
+                            <strong>Danilo Diniz</strong> does</p>
+                        <h1 class="hero-tagline" data-reveal="right" data-reveal-delay="500">DESIGN WITH INTENT.<br /></h1>
+                    </div>
+                    <div class="hero-info">
+                        <p class="hero-subtitle" data-reveal="bottom" data-reveal-delay="850">A self-taught UX/UI and
+                            Product Designer with nearly a decade of experience in the world of tech-startups. I create
+                            compelling experiences using tools such as Figma and Webflow.</p>
+                    </div>
+                    <div class="hero-ctas" data-reveal="bottom" data-reveal-delay="1000">
+                        <a href="/files/danilo-diniz-cv.pdf" class="button-primary" download>DOWNLOAD CV  <span aria-hidden="true">⬇</span><span class="visually-hidden"> (PDF)</span></a>
+                        <a href="https://www.linkedin.com/in/ddiniiz/" class="button-secondary" target="_blank" rel="noopener">LINKEDIN  <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="studies" class="section-studies">
+            <div class="container">
+                <div class="studies-div">
+
+                    <!-- Study card: info left, display right -->
+                    <a href="beamgg-gamification-strategy.html" class="study-card" data-reveal="bottom" data-reveal-delay="1200">
+                        <div class="study-info holofoil">
+                            <h6 class="card-title">Defining a product so it stands above the crowd</h6>
+                            <div class="study-info-tags">
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/gamification-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Gamification</p>
+                                </div>
+                                <div class="info-tag"><img src="images/research-icon.svg" loading="lazy" width="20"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Research</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15" alt=""
+                                        class="info-tag-icon" />
+                                    <p class="tag-label">Case Study</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="study-display" style="--study-image: url('/images/beam-gg/article/01-hero.webp')">
+                            <div class="study-tags">
+                                <div class="study-tag"><img width="40" height="40" src="images/beam-20icon.svg" loading="lazy" alt="Beam.gg"
+                                        class="study-tag-icon" /></div>
+                                <div class="study-tag tag-right">
+                                    <h6 class="study-tag-counter">1/3</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Mirrored study card: display left, info right (same markup + study-card-mirrored) -->
+                    <a href="beamgg-product-design.html" class="study-card study-card-mirrored" data-reveal="bottom"
+                        data-reveal-delay="1300">
+                        <div class="study-info holofoil">
+                            <h6 class="card-title">Distinguishing user requests from user needs</h6>
+                            <div class="study-info-tags">
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/research-icon.svg" loading="lazy" width="20"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Research</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Case Study</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="study-display" style="--study-image: url('/images/beam-gg/product/cover.webp')">
+                            <div class="study-tags">
+                                <div class="study-tag"><img width="40" height="40" src="images/beam-20icon.svg" loading="lazy" alt="Beam.gg"
+                                        class="study-tag-icon" /></div>
+                                <div class="study-tag tag-right">
+                                    <h6 class="study-tag-counter">2/3</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Study card: info left, display right -->
+                    <a href="beamgg-website-brand.html" class="study-card" data-reveal="bottom" data-reveal-delay="1400">
+                        <div class="study-info holofoil">
+                            <h6 class="card-title">Refreshing the branding and making a sleek website that sells</h6>
+                            <div class="study-info-tags">
+                                <div class="info-tag"><img src="images/webflow-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Webflow</p>
+                                </div>
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Case Study</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="study-display" style="--study-image: url('/images/beam-gg/brand/cover.webp')">
+                            <div class="study-tags">
+                                <div class="study-tag"><img width="40" height="40" src="images/beam-20icon.svg" loading="lazy" alt="Beam.gg"
+                                        class="study-tag-icon" /></div>
+                                <div class="study-tag tag-right">
+                                    <h6 class="study-tag-counter">3/3</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Other works: quieter grid of smaller projects / studies.
+             Two tiles per row, widths alternate automatically by position:
+             row 1 wide + narrow, row 2 narrow + wide, then repeats. No size
+             classes needed; just add/reorder tiles. Each tile = edge-to-edge
+             cover (put an <img> in .work-tile-cover) + holofoil info panel
+             (.work-tile-info.holofoil, drawn by js/holofoil.js). Title and tags reuse
+             the study card classes (.card-title, .info-tag, .tag-label).
+             Order: most recent first, Miscellaneous works last. Covers come from
+             each project's own page images; gallery cards link to
+             gallery.html?g=<key> (content: js/gallery-data.js).
+             Year tag: <p class="work-tile-year"> as the cover's first child
+             (styled like the study cards' tags): a visually hidden spoken
+             version ("Years: 2019 to 2020") + the shorthand, aria-hidden.
+             A span reads oldest first, short form: "2017–19"; an approximate
+             year "~2021". Tiles stay ordered most recent first.
+             TODO: Project Coda tile (hidden, commented out below) needs its cover and link. -->
+        <section id="other-works" class="section-works">
+            <div class="container">
+                <!-- Section title: same style as the footer's "Find me here" -->
+                <div class="works-header" data-reveal="bottom" data-reveal-delay="1400">
+                    <p class="footer-text works-heading" role="heading" aria-level="2">My other works</p>
+                </div>
+
+                <div class="works-grid">
+
+                    <!-- Hidden until the case study is finished: Project Coda (wide, first).
+                         To bring it back: add its cover and link, uncomment, and shift the
+                         row labels and reveal delays below back by one tile.
+                    <a href="#" class="work-tile" data-reveal="bottom" data-reveal-delay="1450">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Year: 2026</span><span aria-hidden="true">2026</span></p>[cover image goes here]</div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">PROJECT CODA WEBSITE AND LAUNCHER</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/figma-svgrepo-com.svg" loading="lazy" width="20"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Figma</p>
+                                </div>
+                                <div class="info-tag"><img src="images/webflow-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Webflow</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                    -->
+
+                    <!-- Row 1: wide -->
+                    <a href="pete.html" class="work-tile" data-reveal="bottom" data-reveal-delay="1450">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Year: 2026</span><span aria-hidden="true">2026</span></p>
+                            <img width="1600" height="1200" src="images/pete/showcase-home.webp" loading="lazy" alt="PETE Home page on desktop and mobile" />
+                        </div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">PETE.COM WEBSITE</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/webflow-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Webflow</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Overview</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Row 1: narrow -->
+                    <a href="feminuity.html" class="work-tile" data-reveal="bottom" data-reveal-delay="1500">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Year: 2022</span><span aria-hidden="true">2022</span></p>
+                            <img width="1600" height="1200" src="images/feminuity/hero.webp" loading="lazy" alt="The Feminuity home page hero, with the Solutions section overlapping it" />
+                        </div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">FEMINUITY WEBSITE</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/webflow-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Webflow</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Overview</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Row 2: narrow -->
+                    <a href="gallery.html?g=beam" class="work-tile" data-reveal="bottom" data-reveal-delay="1550">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Year: around 2021</span><span aria-hidden="true">~2021</span></p>
+                            <img width="1676" height="1800" src="images/beam-mockups.webp" loading="lazy" alt="Beam.gg mobile screens: a member profile with badges, quests, and profile cover tiers" />
+                        </div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">BEAM.GG DESIGN GALLERY</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/figma-svgrepo-com.svg" loading="lazy" width="20"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Figma</p>
+                                </div>
+                                <div class="info-tag"><img src="images/gallery-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Gallery</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Row 2: wide -->
+                    <a href="razer-community.html" class="work-tile" data-reveal="bottom" data-reveal-delay="1600">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Year: 2020</span><span aria-hidden="true">2020</span></p>
+                            <img width="1600" height="861" src="images/razer/home.webp" loading="lazy" alt="Razer Community home page: “It’s more than a community, it’s a lifestyle.” over a laptop showing the community, on a rainbow wave background" />
+                        </div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">RAZER COMMUNITY DEMO</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Overview</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Row 3: wide -->
+                    <a href="strumr.html" class="work-tile" data-reveal="bottom" data-reveal-delay="1650">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Year: 2020</span><span aria-hidden="true">2020</span></p>
+                            <img width="1600" height="900" src="images/strumr/stream-room.webp" loading="lazy" alt="Strumr stream room: the embedded livestream, the Twitch chat on the right, and a shared music bar with Media Request, the song now playing and Vote Skip" />
+                        </div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">STRUMR</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Overview</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Row 3: narrow -->
+                    <a href="beamgg-early-concepts.html" class="work-tile" data-reveal="bottom" data-reveal-delay="1700">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Year: 2020</span><span aria-hidden="true">2020</span></p>
+                            <img width="1600" height="901" src="images/beam-concepts/showcase-2.webp" loading="lazy" alt="Angled mockup of the concept’s screens, led by the New York event landing page" />
+                        </div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">BEAM.GG EARLY CONCEPTS</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Overview</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Row 4: narrow -->
+                    <a href="esports-business-conference.html" class="work-tile" data-reveal="bottom" data-reveal-delay="1750">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Year: 2019</span><span aria-hidden="true">2019</span></p>
+                            <img width="1600" height="1000" src="images/ebc/landing.webp" loading="lazy" alt="Top of the EBC landing page: Toronto skyline hero with the event dates, then the What is the EBC section" />
+                        </div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">ESPORTS BUSINESS CONFERENCE</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Overview</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Row 4: wide -->
+                    <a href="the-international-viewing-events.html" class="work-tile" data-reveal="bottom" data-reveal-delay="1800">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Years: 2017 to 2019</span><span aria-hidden="true">2017–19</span></p>
+                            <img width="1600" height="900" src="images/ti/ti9-facebook-cover.webp" loading="lazy" alt="TI9 viewing event Facebook cover: Sky Zone Toronto, August 24 to 25, special guest Jacky “EternalEnVy” Mao" />
+                        </div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">THE INTERNATIONAL VIEWING EVENTS</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/study-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Overview</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- Row 5: full width (odd count: the last tile spans the row) -->
+                    <a href="gallery.html?g=misc" class="work-tile" data-reveal="bottom" data-reveal-delay="1850">
+                        <div class="work-tile-cover">
+                            <p class="work-tile-year"><span class="visually-hidden">Year: around 2017</span><span aria-hidden="true">~2017</span></p>
+                            <img width="1366" height="768" src="images/gallery/misc/virtuocity-capital-metal-execution.webp" loading="lazy" alt="Virtuocity Capital 2017 Championships badge, metallic version" />
+                        </div>
+                        <div class="work-tile-info holofoil">
+                            <h6 class="card-title">MISCELLANEOUS WORKS</h6>
+                            <div class="work-tile-tags">
+                                <div class="info-tag"><img src="images/adobe-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Adobe</p>
+                                </div>
+                                <div class="info-tag"><img src="images/gallery-icon.svg" loading="lazy" width="15"
+                                        alt="" class="info-tag-icon" />
+                                    <p class="tag-label">Gallery</p>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-div">
+                <p class="footer-text">Find me here</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/ddiniiz/" class="footer-link">[linkedin]</a>
+                    <a href="mailto:danilo.dsgns@gmail.com?subject=Portfolio%20Site%20Contact"
+                        class="footer-link">[email]</a>
+                    <a href="/files/danilo-diniz-cv.pdf" class="footer-link" download>[download cv]</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

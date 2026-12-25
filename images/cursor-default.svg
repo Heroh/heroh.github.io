@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="39" viewBox="12 4 40 52">
+  <!-- Normal cursor: hollow triangle arrow. Hotspot = tip (1.5, 1.5 px).
+       Layers: drop shadow (down-right), black outline, white shape —
+       so it reads on light and dark pages. -->
+  <defs>
+    <path id="arrow" fill-rule="evenodd" d="M14 6 L48 40.5 L14 52 Z M20 21.5 L37.3 38.4 L20 44.3 Z"/>
+  </defs>
+  <use href="#arrow" transform="translate(2 2)" fill="#000" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <use href="#arrow" fill="#000" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+  <use href="#arrow" fill="#fff"/>
+</svg>

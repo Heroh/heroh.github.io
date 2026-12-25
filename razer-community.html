@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>dan.dsgns - Razer Community Demo</title>
+    <meta name="description" content="A 2020 demo of a community hub for Razer, designed as a mockup for a possible partnership." />
+
+    <link rel="canonical" href="https://dandsgns.com/razer-community.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="dan.dsgns - Razer Community Demo" />
+    <meta property="og:description" content="A 2020 demo of a community hub for Razer, designed as a mockup for a possible partnership." />
+    <meta property="og:image" content="https://dandsgns.com/images/og/razer-community.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://dandsgns.com/razer-community.html" />
+    <meta property="og:site_name" content="dan.dsgns" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dandsgns.com/images/og/razer-community.jpg" />
+    <meta name="twitter:title" content="dan.dsgns - Razer Community Demo" />
+    <meta name="twitter:description" content="A 2020 demo of a community hub for Razer, designed as a mockup for a possible partnership." />
+
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="images/dandsgns-20favicon.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="48x48" href="images/dandsgns-20favicon-1.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="192x192" href="images/dandsgns-20favicon-2.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="512x512" href="images/dandsgns-20favicon-3.jpg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/app-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Akshar:wght@300..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/site.js"></script>
+    <script src="js/cursor.js" defer></script>
+    <script src="js/smooth-scroll.js" defer></script>
+    <script src="js/holofoil.js" defer></script>
+    <script src="js/smoke.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/article-figures.js" defer></script>
+</head>
+
+<body>
+    <!-- Logo hover heat haze (used by css/style.css). Noise wobbles over time and
+         displaces the wordmark: low x-frequency + high y-frequency = horizontal
+         ripples stacked vertically, like heat shimmer. -->
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+        <filter id="heat-haze" x="-5%" y="-30%" width="110%" height="160%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.004 0.045" numOctaves="1" seed="4" result="noise">
+                <animate attributeName="baseFrequency" dur="2.4s" repeatCount="indefinite"
+                    values="0.004 0.045; 0.006 0.06; 0.003 0.052; 0.004 0.045" />
+            </feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="15" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <header class="section-header" data-reveal="top">
+        <div class="container">
+            <nav class="header-div">
+                <a href="index.html#studies" class="header-link-div div-left">
+                    <span class="header-link">what</span>
+                </a>
+                <a href="index.html" class="header-logo">
+                    <span class="header-wordmark">dan.dsgns</span>
+                </a>
+                <a href="#footer" class="header-link-div div-right">
+                    <span class="header-link">where</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Project overview: holofoil intro (as on gallery.html), one intro
+         paragraph, then the work with captions. Figures are .article-figure,
+         so js/article-figures.js adds hover + Inspect. Images are built by
+         scripts/build_razer.py. -->
+    <main>
+        <section class="section-gallery">
+            <div class="container-reading">
+                <div class="gallery-intro holofoil" data-reveal="bottom" data-reveal-delay="300">
+                    <h1 class="card-title gallery-title">Razer Community Demo</h1>
+                    <div class="work-tile-tags">
+                        <div class="info-tag"><img src="images/adobe-icon.svg" width="15" alt="" class="info-tag-icon" />
+                            <p class="tag-label">Adobe</p>
+                        </div>
+                        <div class="info-tag"><img src="images/study-icon.svg" width="15" alt="" class="info-tag-icon" />
+                            <p class="tag-label">Overview</p>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="index.html#other-works" class="button-primary gallery-back" data-reveal="left" data-reveal-delay="400">&larr; Back to works</a>
+
+                <p class="overview-intro article-lede" data-reveal="bottom" data-reveal-delay="500">In 2020, as Beam.gg was turning into an online community platform, I designed this demo of a <mark>community hub for Razer</mark>, as a mockup for a <mark>possible partnership</mark>. It imagines a Razer Community where members talk in a discussion feed, level up and unlock achievements, climb a leaderboard and spend points in a reward shop paying with Razer Silver, all in Razer’s black and green, with a <mark>small UI kit</mark> of type, colour and buttons to keep the screens consistent.</p>
+
+                <div class="overview-gallery">
+                    <figure class="article-figure">
+                        <img width="1600" height="861" src="images/razer/home.webp" data-full="images/razer/home-full.webp" alt="Razer Community home page: “It’s more than a community, it’s a lifestyle.” over a laptop showing the community, on a rainbow wave background" loading="lazy" />
+                        <figcaption>Home: “It’s more than a community, it’s a lifestyle.”</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1316" src="images/razer/discussion.webp" data-full="images/razer/discussion-full.webp" alt="Discussion feed on the Popular tab: a post with a photo, upvotes and comments, with Important Threads and For You on the side" loading="lazy" />
+                        <figcaption>Discussion feed, Popular tab, with pinned threads and a For You list.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1316" src="images/razer/discussion-new.webp" data-full="images/razer/discussion-new-full.webp" alt="Discussion feed on the New tab" loading="lazy" />
+                        <figcaption>Discussion: New tab.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1316" src="images/razer/discussion-top.webp" data-full="images/razer/discussion-top-full.webp" alt="Discussion feed on the Top Posts tab" loading="lazy" />
+                        <figcaption>Discussion: Top Posts tab.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1316" src="images/razer/discussion-following.webp" data-full="images/razer/discussion-following-full.webp" alt="Discussion feed on the Following tab, with no followed posts yet" loading="lazy" />
+                        <figcaption>Discussion: Following tab, empty state.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1316" src="images/razer/leaderboard.webp" data-full="images/razer/leaderboard-full.webp" alt="Leaderboard table with Your Ranking and Best of May on the side" loading="lazy" />
+                        <figcaption>Leaderboard, with your ranking and the best of the month.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1316" src="images/razer/reward-shop.webp" data-full="images/razer/reward-shop-full.webp" alt="Reward shop grid of games and gear, with the banner “Participate, gather points, earn prizes.”" loading="lazy" />
+                        <figcaption>Reward shop: participate, gather points, earn prizes.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="1600" height="1316" src="images/razer/reward-shop-search.webp" data-full="images/razer/reward-shop-search-full.webp" alt="Reward shop with search results" loading="lazy" />
+                        <figcaption>Reward shop search.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="347" height="489" src="images/razer/notifications.webp" alt="Notifications panel: a level-up and two achievements with the XP earned, then account links" loading="lazy" />
+                        <figcaption>Notifications: level-ups and achievements, with the XP earned.</figcaption>
+                    </figure>
+                    <figure class="article-figure">
+                        <img width="582" height="703" src="images/razer/purchase.webp" alt="Order summary for a Steam key, with a Pay with Razer Silver button" loading="lazy" />
+                        <figcaption>Purchase summary, paid with Razer Silver.</figcaption>
+                    </figure>
+                    <figure class="article-figure preview-left">
+                        <img width="1600" height="900" src="images/razer/ui-kit.webp" data-full="images/razer/ui-kit-full.webp" alt="UI kit: Titillium Bold, the green #00FF00, icons and button styles on dark and light" loading="lazy" />
+                        <figcaption>UI kit: type, Razer green, icons and buttons on dark and light.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-div">
+                <p class="footer-text">Find me here</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/ddiniiz/" class="footer-link">[linkedin]</a>
+                    <a href="mailto:danilo.dsgns@gmail.com?subject=Portfolio%20Site%20Contact"
+                        class="footer-link">[email]</a>
+                    <a href="/files/danilo-diniz-cv.pdf" class="footer-link" download>[download cv]</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

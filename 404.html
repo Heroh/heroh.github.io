@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>dan.dsgns - Page not found</title>
+    <meta name="description" content="This page doesn’t exist or has moved." />
+    <meta name="robots" content="noindex" />
+
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="/images/dandsgns-20favicon.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="48x48" href="/images/dandsgns-20favicon-1.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="192x192" href="/images/dandsgns-20favicon-2.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="512x512" href="/images/dandsgns-20favicon-3.jpg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/app-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Akshar:wght@300..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&display=swap" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/site.js"></script>
+    <script src="/js/holofoil.js" defer></script>
+    <script src="/js/smoke.js" defer></script>
+    <script src="/js/cursor.js" defer></script>
+    <script src="/js/smooth-scroll.js" defer></script>
+</head>
+
+<body>
+    <!-- Logo hover heat haze (used by css/style.css). Noise wobbles over time and
+         displaces the wordmark: low x-frequency + high y-frequency = horizontal
+         ripples stacked vertically, like heat shimmer. -->
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+        <filter id="heat-haze" x="-5%" y="-30%" width="110%" height="160%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.004 0.045" numOctaves="1" seed="4" result="noise">
+                <animate attributeName="baseFrequency" dur="2.4s" repeatCount="indefinite"
+                    values="0.004 0.045; 0.006 0.06; 0.003 0.052; 0.004 0.045" />
+            </feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="15" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <header class="section-header" data-reveal="top">
+        <div class="container">
+            <nav class="header-div">
+                <a href="/#studies" class="header-link-div div-left">
+                    <span class="header-link">what</span>
+                </a>
+                <a href="/" aria-current="page" class="header-logo">
+                    <span class="header-wordmark">dan.dsgns</span>
+                </a>
+                <a href="/#footer" class="header-link-div div-right">
+                    <span class="header-link">where</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 404: served by the web server for any missing address, at that
+         address, so every link and asset path here is absolute (/...).
+         Layout and type reuse the home page hero (section 5 of css/style.css). -->
+    <main>
+        <section class="section-hero section-404">
+            <div class="container">
+                <div class="hero-div">
+                    <div class="hero-heading">
+                        <p class="hero-eyebrow" data-reveal="left" data-reveal-delay="300">
+                            <strong>Error 404</strong> · page not found</p>
+                        <h1 class="hero-tagline" data-reveal="right" data-reveal-delay="600">LOST THE THREAD.</h1>
+                    </div>
+                    <div class="hero-info">
+                        <p class="hero-subtitle" data-reveal="bottom" data-reveal-delay="900">The page you’re looking
+                            for doesn’t exist or has moved. Head back home to see the latest work.</p>
+                    </div>
+                    <div class="hero-ctas" data-reveal="bottom" data-reveal-delay="1100">
+                        <a href="/" class="button-primary">&larr; BACK TO HOME</a>
+                        <a href="/#other-works" class="button-secondary">VIEW WORKS</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-div">
+                <p class="footer-text">Find me here</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/ddiniiz/" class="footer-link">[linkedin]</a>
+                    <a href="mailto:danilo.dsgns@gmail.com?subject=Portfolio%20Site%20Contact"
+                        class="footer-link">[email]</a>
+                    <a href="/files/danilo-diniz-cv.pdf" class="footer-link" download>[download cv]</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

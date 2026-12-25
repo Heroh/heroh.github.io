@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>dan.dsgns - Beam.gg Gamification Strategy</title>
+    <meta name="description" content="The big one about Beam.gg’s defining feature and how we got there." />
+
+    <link rel="canonical" href="https://dandsgns.com/beamgg-gamification-strategy.html" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="dan.dsgns - Beam.gg Gamification Strategy" />
+    <meta property="og:description" content="The big one about Beam.gg’s defining feature and how we got there." />
+    <meta property="og:image" content="https://dandsgns.com/images/og/beamgg-gamification-strategy.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="https://dandsgns.com/beamgg-gamification-strategy.html" />
+    <meta property="og:site_name" content="dan.dsgns" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dandsgns.com/images/og/beamgg-gamification-strategy.jpg" />
+    <meta name="twitter:title" content="dan.dsgns - Beam.gg Gamification Strategy" />
+    <meta name="twitter:description" content="The big one about Beam.gg’s defining feature and how we got there." />
+
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="images/dandsgns-20favicon.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="48x48" href="images/dandsgns-20favicon-1.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="192x192" href="images/dandsgns-20favicon-2.jpg" />
+    <link rel="icon" type="image/jpeg" sizes="512x512" href="images/dandsgns-20favicon-3.jpg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/app-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Akshar:wght@300..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Share+Tech+Mono&display=swap" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/site.js"></script>
+    <script src="js/cursor.js" defer></script>
+    <script src="js/smooth-scroll.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/article-figures.js" defer></script>
+</head>
+
+<body>
+    <!-- Logo hover heat haze (used by css/style.css). Noise wobbles over time and
+         displaces the wordmark: low x-frequency + high y-frequency = horizontal
+         ripples stacked vertically, like heat shimmer. -->
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+        <filter id="heat-haze" x="-5%" y="-30%" width="110%" height="160%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.004 0.045" numOctaves="1" seed="4" result="noise">
+                <animate attributeName="baseFrequency" dur="2.4s" repeatCount="indefinite"
+                    values="0.004 0.045; 0.006 0.06; 0.003 0.052; 0.004 0.045" />
+            </feTurbulence>
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="15" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+    </svg>
+
+    <header class="section-header" data-reveal="top">
+        <div class="container">
+            <nav class="header-div">
+                <a href="index.html#studies" class="header-link-div div-left">
+                    <span class="header-link">what</span>
+                </a>
+                <a href="index.html" class="header-logo">
+                    <span class="header-wordmark">dan.dsgns</span>
+                </a>
+                <a href="#footer" class="header-link-div div-right">
+                    <span class="header-link">where</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <article>
+            <div class="container-article">
+                <div class="article-div">
+                    <h1 class="article-title">Defining a product so it stands above the crowd — Beam.gg Gamification Strategy</h1>
+                    <p><em>The big one about Beam.gg’s defining feature and how we got there — see <a href="beamgg-product-design.html">Product Design</a> and <a href="beamgg-website-brand.html">Website and Brand Identity</a> for the eye-candy.</em></p>
+                    <div class="article-block">
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/article/01-hero.webp" alt="Beam.gg profile, quests, badges, level rankings and profile covers across several mobile screens, next to the Beam logo" loading="lazy" />
+                        </figure>
+                        <h2>From regular platform to a big increase in conversion and a majorly successful early-access campaign.</h2>
+                        <p class="article-lede">That’s the gist of my <mark>2020 to 2022</mark> working as the <mark>solo designer</mark> on Beam.gg, a B2B2C online community platform built by a <mark>team of less than five</mark>. Making gamification its forefront was the insight the product needed, increasing conversion by <mark>over 30%</mark> on A/B tests, and earning us an invite to the exclusive <mark>AppSumo Select</mark> campaign.</p>
+                        <p>From early planning to designing and prototyping, we’ll dive into how I helped introduce gamification into the platform, making it its defining feature and giving users a promising alternative over well-established competitors.</p>
+                        <div class="article-spacer"></div>
+                        <h2>We tackled a problem that already had a solution.</h2>
+                        <p>Beam.gg came to life from the pandemic-driven boom in online communities — but the challenge was never building a platform. Online communities have existed since forums and IRC; <strong>the real issue is that they all offer the same old toolkit.</strong></p>
+                        <p>We started as a forum-based system with private ownership, which separated us from regular social media but put us right next to established platforms like Circle and Tribe.</p>
+                        <p>Being a small but strong start-up with less than 5 members, we knew the standard toolkit alone wasn’t enough. <strong>Our product needed a hook</strong> to stop people from choosing the bigger, more polished and mature competitors.</p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/article/02-same-toolkit.webp" alt="The Beam.gg landing page in front of the Circle and Tribe landing pages" loading="lazy" />
+                            <figcaption>Same toolkit, different colours: Beam.gg next to Circle and Tribe.</figcaption>
+                        </figure>
+                        <h2>Gamification created retention and engagement, for B’s and C’s alike.</h2>
+                        <p>Growing up with video-games, I was already familiar with gamification before even knowing the term, but during research I understood the true power of gamification and how positively it affects products.</p>
+                        <p>From drastic increases in engagement and retention, to boosted productivity and task-completion in large companies. Those are only some of the success stories that involve gamification and its applications.</p>
+                        <p>With that much personal connection and proof of success, it felt only natural to design the product with a strong emphasis on gamification.</p>
+                        <p>After a quiet soft-launch, the feedback we got from customers — aside from bug reports and general feature requests — was a positive outlook on the gamified features. Being a small team, <strong>I was part of the direct Intercom support</strong>, and without a formal R&amp;D process, hearing directly from the people using the platform was incredibly valuable to understand what people actually wanted and what the product truly needed.</p>
+                        <p>This was a signal that the gamification we had was a good foundation, but it was only later that we shifted the product’s identity to having gamification at its forefront, <strong>which gave us a massive increase in conversion and a wildly successful AppSumo campaign.</strong> We still had a ways to go, and the multi-year journey happened one step at a time.</p>
+                        <h2>Implementing and presenting gamified features in a compelling way wasn’t easy.</h2>
+                        <p>Even a basic, run-of-the-mill upvoting system can be considered gamification. That one is the easy part that only scratches the surface. <em>The hard part of gamification is the features that require a long-term presence</em>, and ensuring those features are working in tandem as part of a large structure is what makes or breaks it.</p>
+                        <p>As just mentioned, we started with a basic upvote system as the basis for the user interaction within the community. A user would create a new thread and others could upvote or downvote to generate engagement and impact that post’s position in the community’s feed. <em>That’s the tray that held the cake in place.</em> We later also introduced Reactions, which was a way for users to further express their feelings on a post or comment, and we got great customer feedback from it, especially from community owners once we allowed them to customize the reaction icons and naming.</p>
+                        <p><strong>User profiles and the features we built for them made up the base of the cake. </strong>Profiles didn’t simply have an upvote counter, we created an entire <strong>Leveling system</strong> that tied together several other important features, such as <strong>Quests</strong> that gave users big and small objectives — like submitting a comment or upvoting a post — which would earn them <strong>Experience points</strong>, building up towards their <strong>Profile Level</strong>.</p>
+                        <p>One important aspect about Quests was letting users claim the experience points for themselves. After meeting the requirements, the user would get a notification of Quest Completion, and on the Quest board they would claim the quest bounty, which gave a strong sense of accomplishment instead of simply seeing a number go up without action.</p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/article/03-gamified-features.webp" alt="Beam.gg screens for a profile, quests, level rankings and badges, and a post with emoji reactions" loading="lazy" />
+                            <figcaption>Gamification features, in order: Profile Showcase, Quests, Levels and Rankings, Badges, Custom Reactions.</figcaption>
+                        </figure>
+                        <p>Aside from giving users bragging rights, Profile Level is a bit artificial without proper rewards. Having played many online games in the past, one of the ways I knew to create meaningful progression was to offer clear milestone rewards that can be shown to other users. I landed on profile customization tied to the profile level — those being <strong>Avatar Frames and Profile Covers</strong> — which not only gave meaning to leveling up but also a way for users to express and showcase said progression. We also added <strong>Badges</strong> (commonly known in gaming as Achievements) that were awarded after a specific objective or set of quests was complete.</p>
+                        <p>Creating the profile customization was a challenge in itself. With highly limited resources, I put a lot of thought into making interesting visuals that people would actually strive to obtain. One of the things I really wanted to introduce was <strong>Animated Customization</strong>, which had to be crisp enough to look good but lightweight enough to not impact performance.</p>
+                        <p>The final implementation for the animated rewards required a very precise process. First, since the project was on a tight budget, I had to find royalty-free resources I liked well enough to use. After having a good video, I created a masked overlay on Photoshop and exported the loop in individual frames. With a few dozen frames exported, I would run them into an <strong>APNG (Animated PNG)</strong> program that would turn those loose frames into a crisp, transparent and lightweight file that could be used in the project.</p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/article/04-customization.webp" alt="Animated grid of the 13 avatar frames on the left and the 12 profile covers on the right, with the animated ones playing" loading="lazy" />
+                            <figcaption>Avatar frames and profile covers, the customization users unlocked by levelling up. The animated ones are APNGs and WebM loops.</figcaption>
+                        </figure>
+                        <p>We also introduced <strong>Engagement Leaderboards</strong>, which would display to the whole community the top most active users, creating yet another layer of bragging rights and incentive for users to interact. <em>This and other features we implemented over time made for the rest of the cake.</em></p>
+                        <h2>All of this effort added up to give us our big breakthrough.</h2>
+                        <p>Following the soft-launch, the team started to push towards more broad social media presence with a greater emphasis on ratings websites. We had a small but still successful Product Hunt release, earning us a solid <strong>4.9/5 score in over 25 reviews.</strong> We also got a <strong>4.7/5 in over 10 reviews on Capterra.</strong> But our big day would happen later, and it really took us by surprise.</p>
+                        <p>After launching on Product Hunt and getting a decent amount of real and active users, we started to get a lot of positive feedback on the Gamified features available at the time. That’s where the request to allow Custom Reactions came from, among a few others. Noticing that, I decided to run a simple A/B test on the website’s Home page, changing only the headlines on the Hero Section.</p>
+                        <p>Home A had a more general language, something along the lines of <em>“Your online community platform is only a few clicks away”</em>, with a brief mention of Gamification on the sub-header.</p>
+                        <p>Home B had an emphasis on Gamification right off the bat. <em>“A gamified community platform built for easy engagement,”</em> with more details about the gamified features on the sub-header.</p>
+                        <p>After running the test for even a few days, it was already noticeable in the Analytics that the conversion rate was significantly higher, <strong>settling at a conversion rate more than 30% higher than Home A’s.</strong> Drop-off point was also improved, people were scrolling and clicking further in Home B than in Home A.</p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/article/05-ab-test.webp" alt="The two hero versions of the A/B test fading into each other: Home A and Home B" loading="lazy" />
+                            <figcaption>Home A and Home B, the two hero headlines in the A/B test.</figcaption>
+                        </figure>
+                        <p>The real change wasn’t just from adding a feature, it was the realization we could sell an end result — engaged communities that stay around for longer — instead of a simple platform-creation toolkit.</p>
+                        <p>With gamification now at the forefront, we launched a <strong>Self Listed AppSumo campaign.</strong> It blew us out of the water. Our servers didn’t go down, but when the campaign ended it still took us weeks to go over all the messages we received on our Intercom support <em>(small start-up, the designer is also a customer support rep)</em>. Many messages about issues and bugs, but also plenty of positive feedback and incredible feature requests, some we were already planning and some we didn’t know we needed.</p>
+                        <figure class="article-figure">
+                            <img width="1600" height="1200" src="images/beam-gg/article/06-user-reviews.png" alt="Four user reviews of Beam.gg: two from AppSumo and two from Capterra" loading="lazy" />
+                            <figcaption>Reviews from AppSumo and Capterra.</figcaption>
+                        </figure>
+                        <p>After this successful launch, we received an invite to participate in the <strong>AppSumo Select campaign</strong>, a curated campaign promoted by the AppSumo team to give products an even bigger spotlight. Only a few of the self listed products make it to the Select Campaign, so it was a great morale boost for the team and a big social proof that our product was heading in the right direction.</p>
+                        <h2>Looking back, we had a great product that did what the others overlooked.</h2>
+                        <p>It seems obvious to me today that gamification needs to be an integral part of any product or service that involves groups of people. Nowadays giants like Discord and Reddit lean heavily on gamification too, which only confirms the bet we made early on. You can also see these patterns in dating apps, marketplaces, sports apps, you name it. It’s clear to me now that having extrinsic motivators through gamification is a massively effective way of improving user retention and engagement.</p>
+                        <p><strong>What we failed to deliver was the customization for the gamification itself on the Business side.</strong> A common piece of feedback we had was that our customers wanted to have their own quests, profile unlocks and a way to increase experience gain, among others. It was a design oversight mixed with constraints of time and resources, but <em>that is the one big thing I would’ve given a major focus if given a re-do.</em></p>
+                        <p>With all of what I learned about gamification in this project, along with the experience of designing and prototyping an entire product, tackling and solving other problems like the APNG profile customizations, I’m excited to think about what projects I can bring this experience into next.</p>
+                        <div class="article-spacer"></div>
+                        <p><em>Also read the other Beam.gg studies, <a href="beamgg-product-design.html">Product Design</a> and <a href="beamgg-website-brand.html">Website and Brand Identity</a>.</em></p>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-div">
+                <p class="footer-text">Find me here</p>
+                <div class="footer-links">
+                    <a href="https://www.linkedin.com/in/ddiniiz/" class="footer-link">[linkedin]</a>
+                    <a href="mailto:danilo.dsgns@gmail.com?subject=Portfolio%20Site%20Contact"
+                        class="footer-link">[email]</a>
+                    <a href="/files/danilo-diniz-cv.pdf" class="footer-link" download>[download cv]</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
